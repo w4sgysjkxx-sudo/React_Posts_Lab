@@ -1,0 +1,14 @@
+
+import Posts from './components/Posts';
+import './App.css';
+
+function App() {
+  return (
+    <div className="app-container">
+      <h1>Список постов</h1>
+      <Posts />
+    </div>
+  );
+}
+
+export default App;

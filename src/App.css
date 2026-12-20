@@ -1,0 +1,18 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.app-container h1 {
+  font-size: 24px;
+  color: #222;
+  margin: 0;
+}
